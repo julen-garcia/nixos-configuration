@@ -37,6 +37,7 @@
     ./services/servarr
     ./services/yamtrack.nix
     ./services/mosquitto.nix
+    ./services/matter-server.nix
   ];
 
   # Import the needed secrets
