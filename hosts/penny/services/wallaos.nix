@@ -6,6 +6,6 @@
 
   wallaos = {
     enable = true;
-    version = "5.11.1";
+    version = "5.13.1";
   };
 }

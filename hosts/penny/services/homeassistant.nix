@@ -2,7 +2,7 @@
 let
   vars = {
     homeassistant = {
-      version = "2026.11";
+      version = "2026.12";
       port = 8123;
     };
     nut-upsd = {

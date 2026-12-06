@@ -1,6 +1,6 @@
 { lib, config, pkgs, ... }:
 let
-  version = "v26.08.3";
+  version = "v26.11.4";
   dataPath = "/var/lib/homer";
   port = 5002;
   user = "homer";
