@@ -126,12 +126,12 @@
 
   # limit journal size
   services.journald = {
-    storage = "persistent"; # Keeps logs across reboots (/var/log/journal)
-    rateLimitBurst = 1000;
-    rateLimitInterval = "1s";
     settings = {
       Journal = {
         SystemMaxUse="128M";
+        Storage = "persistent"; # Keeps logs across reboots (/var/log/journal)
+        RateLimitBurst = 1000;
+        RateLimitInterval = "1s";
       };
     };
   };
