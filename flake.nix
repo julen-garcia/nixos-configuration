@@ -2,11 +2,11 @@
   description = "NixOS config";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -28,7 +28,8 @@
       inputs.home-manager.follows = "home-manager";
     };
 
-    jellarr.url = "github:venkyr77/jellarr";
+    #jellarr.url = "github:venkyr77/jellarr";
+    jellarr.url = "/home/julen/gitrepos/jellarr";
 
     nixarr.url = "github:rasmus-kirk/nixarr";
 

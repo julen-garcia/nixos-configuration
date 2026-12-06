@@ -129,9 +129,11 @@
     storage = "persistent"; # Keeps logs across reboots (/var/log/journal)
     rateLimitBurst = 1000;
     rateLimitInterval = "1s";
-    extraConfig = ''
-      SystemMaxUse=128M
-    '';
+    settings = {
+      Journal = {
+        SystemMaxUse="128M";
+      };
+    };
   };
 
   # # Enable Wake On Lan
@@ -146,5 +148,6 @@
   system.stateVersion = "25.05"; # Did you read the comment?
 
 }
+
 
 
