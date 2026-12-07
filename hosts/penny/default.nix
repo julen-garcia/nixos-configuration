@@ -110,6 +110,7 @@
         matchConfig.Name = "enp2s0";
         networkConfig = {
           DHCP = "yes";
+          IPv6AcceptRA = true;
         };
         dhcpV4Config.UseRoutes = false; # Do not use this interfaces for internet access
       };
