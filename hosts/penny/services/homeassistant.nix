@@ -2,7 +2,7 @@
 let
   vars = {
     homeassistant = {
-      version = "2026.12";
+      version = "2026.12.2";
       port = 8123;
     };
     nut-upsd = {
@@ -44,7 +44,7 @@ in
         PACKAGES = "iputils";
       };
       image = "ghcr.io/home-assistant/home-assistant:${vars.homeassistant.version}";
-      devices = ["/dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_a68e70185c5aee11a3358cdc8ffcc75d-if00-port0:/dev/ttyUSB0"];
+      #devices = ["/dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_a68e70185c5aee11a3358cdc8ffcc75d-if00-port0:/dev/ttyUSB0"];
       extraOptions = [
         "--network=host"
       ];
