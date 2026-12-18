@@ -114,6 +114,7 @@ in
           "yamtrack.junaga.com,penny.junaga.com"
           "jellyfin.junaga.com,penny.junaga.com"
           "mqtt.junaga.com,penny.junaga.com"
+          "couchdb.junaga.com,penny.junaga.com"
         ];
 
         expandHosts = true;
