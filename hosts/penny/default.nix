@@ -38,6 +38,7 @@
     ./services/yamtrack.nix
     ./services/mosquitto.nix
     ./services/matter-server.nix
+    ./services/couchdb.nix
   ];
 
   # Import the needed secrets
