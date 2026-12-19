@@ -17,4 +17,6 @@
     jetbrains-mono
   ];
 
+  programs.obsidian.enable = true;
+
 }
